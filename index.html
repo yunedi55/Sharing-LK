@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penguatan Guru Sekolah Kristen Sunodia</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #6B1F2E 0%, #4A1520 50%, #2A0D14 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Efek gemerlap background */
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            animation: sparkle 3s infinite;
+            pointer-events: none;
+        }
+
+        @keyframes sparkle {
+            0%, 100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 40px 30px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+
+
+        h1 {
+            color: #6B1F2E;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-item {
+            background: white;
+            border: 2px solid #E5E5E5;
+            border-radius: 16px;
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: #333;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .link-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.5), transparent);
+            transition: left 0.5s;
+        }
+
+        .link-item:hover::before {
+            left: 100%;
+        }
+
+        .link-item:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(107, 31, 46, 0.2);
+            border-color: #8B2635;
+        }
+
+        .link-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #8B2635 0%, #6B1F2E 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+            box-shadow: 0 4px 12px rgba(107, 31, 46, 0.3);
+        }
+
+        .link-content {
+            flex: 1;
+        }
+
+        .link-title {
+            font-weight: 600;
+            font-size: 16px;
+            color: #6B1F2E;
+            margin-bottom: 2px;
+        }
+
+        .link-desc {
+            font-size: 12px;
+            color: #888;
+        }
+
+        .arrow {
+            font-size: 20px;
+            color: #6B1F2E;
+            transition: transform 0.3s ease;
+        }
+
+        .link-item:hover .arrow {
+            transform: translateX(5px);
+        }
+
+        /* Gemerlap pada link saat hover */
+        .link-sparkle {
+            position: absolute;
+            width: 3px;
+            height: 3px;
+            background: #8B2635;
+            border-radius: 50%;
+            pointer-events: none;
+            animation: linkSparkle 1s ease-out forwards;
+        }
+
+        @keyframes linkSparkle {
+            0% {
+                opacity: 1;
+                transform: translate(0, 0) scale(0);
+            }
+            100% {
+                opacity: 0;
+                transform: translate(var(--tx), var(--ty)) scale(1);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+
+            .link-item {
+                padding: 14px 18px;
+            }
+
+            .link-icon {
+                width: 45px;
+                height: 45px;
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Penguatan Guru<br>Sekolah Kristen Sunodia</h1>
+            <p class="subtitle">Bahan Pembelajaran & Lembar Kerja</p>
+        </div>
+
+        <div class="links">
+            <a href="https://drive.google.com/drive/folders/16uBKOVe6gISQnG2_BIDUs-hKQWfTepFp" target="_blank" class="link-item" data-link="bahan">
+                <div class="link-icon">📚</div>
+                <div class="link-content">
+                    <div class="link-title">Bahan Pembelajaran</div>
+                    <div class="link-desc">Materi & modul pembelajaran</div>
+                </div>
+                <div class="arrow">→</div>
+            </a>
+
+            <a href="https://drive.google.com/drive/folders/1l_bJ4x1THCoC3St6GV1lsKSZDey0Bl5P" target="_blank" class="link-item" data-link="lk1-sd">
+                <div class="link-icon">📝</div>
+                <div class="link-content">
+                    <div class="link-title">LK 1 dan LK 2 SD/SMP/SMA</div>
+                    <div class="link-desc">Lembar kerja tingkat SD, SMP, dan SMA</div>
+                </div>
+                <div class="arrow">→</div>
+            </a>
+
+            <a href="https://drive.google.com/drive/folders/1_5TQsfEpzNQtCrEkD4uF0XlnPumcvX8M" target="_blank" class="link-item" data-link="lk1-paud">
+                <div class="link-icon">🎨</div>
+                <div class="link-content">
+                    <div class="link-title">LK 1 dan LK 2 PAUD</div>
+                    <div class="link-desc">Lembar kerja tingkat PAUD</div>
+                </div>
+                <div class="arrow">→</div>
+            </a>
+
+            <a href="https://drive.google.com/drive/folders/1lFRzISA00VQ7Jv3ly8driKNvj7RGUZGq" target="_blank" class="link-item" data-link="lk3-sd">
+                <div class="link-icon">📋</div>
+                <div class="link-content">
+                    <div class="link-title">LK 3 SD/SMP/SMA</div>
+                    <div class="link-desc">Lembar kerja lanjutan SD, SMP, dan SMA</div>
+                </div>
+                <div class="arrow">→</div>
+            </a>
+
+            <a href="https://drive.google.com/drive/folders/1Mmb4xb5oXzNkfClqpB-9GUUGrdvxhC1h" target="_blank" class="link-item" data-link="lk3-paud">
+                <div class="link-icon">🖍️</div>
+                <div class="link-content">
+                    <div class="link-title">LK 3 PAUD</div>
+                    <div class="link-desc">Lembar kerja lanjutan PAUD</div>
+                </div>
+                <div class="arrow">→</div>
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Efek gemerlap background
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = Math.random() * 3 + 's';
+            document.body.appendChild(sparkle);
+
+            setTimeout(() => sparkle.remove(), 3000);
+        }
+
+        // Buat gemerlap secara berkala
+        setInterval(createSparkle, 300);
+
+        // Efek gemerlap saat hover pada link
+        document.querySelectorAll('.link-item').forEach(item => {
+            item.addEventListener('mouseenter', function(e) {
+                const rect = this.getBoundingClientRect();
+                
+                for (let i = 0; i < 8; i++) {
+                    setTimeout(() => {
+                        const sparkle = document.createElement('div');
+                        sparkle.className = 'link-sparkle';
+                        
+                        const x = Math.random() * rect.width;
+                        const y = Math.random() * rect.height;
+                        
+                        sparkle.style.left = x + 'px';
+                        sparkle.style.top = y + 'px';
+                        sparkle.style.setProperty('--tx', (Math.random() - 0.5) * 100 + 'px');
+                        sparkle.style.setProperty('--ty', (Math.random() - 0.5) * 100 + 'px');
+                        
+                        this.appendChild(sparkle);
+                        
+                        setTimeout(() => sparkle.remove(), 1000);
+                    }, i * 50);
+                }
+            });
+
+            item.addEventListener('click', function(e) {
+                e.preventDefault();
+                const linkType = this.dataset.link;
+                alert(`Menuju ke: ${this.querySelector('.link-title').textContent}\n\nSilakan ganti # pada href dengan URL tujuan Anda.`);
+            });
+        });
+
+        // Buat gemerlap awal
+        for (let i = 0; i < 20; i++) {
+            setTimeout(createSparkle, i * 100);
+        }
+    </script>
+</body>
+</html>
